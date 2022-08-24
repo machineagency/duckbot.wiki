@@ -6,6 +6,9 @@
 3. Sufficient 24-well plates, sterile media and duckweed plants available. 
 4. Jubilee machine set up with Media-dispensing syringe tool (50 mL), Duckweed transfer syringe tool and lab automation bedplate. 
 
+Duckweed transfer:
+Place a container filled with fronds of the relevant duckweed type and the machine will attempt to move individual fronds into the relevant wells. After each attempt at filling all wells a camera will take pictures of each well to confirm success and then unsuccessful wells will be reattempted
+
 
 # Notebook 2 - Image plates
 
