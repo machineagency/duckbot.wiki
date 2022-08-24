@@ -1,6 +1,6 @@
 # Experiment config files
 
-# Labware config files
+# Hardware-Labware config files
 #X and Y should get the machine to the center of the reservoir. 
 media_reservoir = { 'x' : 75, 'y' : 241,} #You could just point to the middle of position 0. 
 
