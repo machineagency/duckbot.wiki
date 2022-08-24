@@ -26,3 +26,8 @@ z_dict = {"zero": 0, #Note that zeros
           "aspirate" : -46.5, #Measure this for yourself and your labware/toolheads.
           "dispense" : -21.5
          }
+
+ "inoculation_loop_z_dict" : {"collect": -34.7,  # what height fully immerses the inoculation loop in the reservoir?
+                          "move" : -7, # what height clears all labware to move between reservoir/well plates?
+                          "transfer" : -32  # what height fully immerses the innoculation loop in the well plate?
+                          }
