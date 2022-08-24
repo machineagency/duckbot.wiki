@@ -1,5 +1,12 @@
 # Notebook 1 - Plate set up
 
+### Pre-requisites to use this script
+1. Precise plate and well positions for your machine defined in Plate_positions.py in the 'utils' subdirectory. 
+2. All the parameters defined in the cell 'User paramters'. 
+3. Sufficient 24-well plates, sterile media and duckweed plants available. 
+4. Jubilee machine set up with Media-dispensing syringe tool (50 mL), Duckweed transfer syringe tool and lab automation bedplate. 
+
+
 # Notebook 2 - Image plates
 
 This notebook will guide you through collecting images of duckweed at a single time point of a growth assay experiment. You will run this notebook every time you want to collect image data and the resulting image files will be saved into the folder you predefined. 
