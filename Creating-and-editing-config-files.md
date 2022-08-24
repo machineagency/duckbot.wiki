@@ -1,0 +1,22 @@
+# Experiment config files
+
+# Labware config files
+#X and Y should get the machine to the center of the reservoir. 
+media_reservoir = { 'x' : 75, 'y' : 241,} #You could just point to the middle of position 0. 
+
+#Tool positions
+media_syringe = 2 #What jubilee tool position did you define this as?
+duckweed_syringe = 3
+inoculation_loop = 4
+
+#Volume calculations
+dispenses_per_syringe_fill = 20
+dispense_mL = 1.5 #In mL
+vol_conversion = 3.9 #One mL is 3.9 units. 
+dispense_offset = dispense_mL * vol_conversion
+
+#Z-positions for different actions
+z_dict = {"zero": 0, #Note that zeros
+          "aspirate" : -46.5, #Measure this for yourself and your labware/toolheads.
+          "dispense" : -21.5
+         }
