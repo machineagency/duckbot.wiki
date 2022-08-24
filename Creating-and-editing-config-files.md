@@ -1,6 +1,12 @@
 # Experiment config files
 
+
+
 # Hardware-Labware config files
+
+## Labware config
+All should be in arbitrary Jubilee motor units. Find this manually on the machine. They shouldn't need to be updated until you start using a new reservoir. And if that's the case you could create a labware library and then define the media_reservoir variable as one of the objects in your library.
+
 #X and Y should get the machine to the center of the reservoir. 
 media_reservoir = { 'x' : 75, 'y' : 241,} #You could just point to the middle of position 0. 
 
