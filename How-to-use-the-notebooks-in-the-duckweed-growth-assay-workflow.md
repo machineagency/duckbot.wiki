@@ -23,3 +23,10 @@ The camera tool is accessible and in position 1 on the Jubilee
 Once those steps are complete run the cells in this notebook in order
 
 # Notebook 3 - Data analysis
+### How to use this notebook
+ - Enter the details requested in part 1
+ - In part 2 each cell will execute a different analysis. Feel free to use and modify based on your own needs.
+ 
+ ##### Assumptions made by this notebook
+  - Experimental data are a timeseries of images of duckweed growing in 24 plat wells. Image files are stored in the same directory according to the format "exptname_plate_wellID_yyyymmdd.jpg.
+  - Experiment metadata are stored in a .json file, with information on which samples and media are in which wells. 
