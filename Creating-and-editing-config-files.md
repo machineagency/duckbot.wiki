@@ -1,5 +1,7 @@
 # Experiment config files
-
+* **Format**: Each config file is a JSON, which has particularly formatting requirements. You can learn more and validate your JSON drafts [here](https://jsonformatter.curiousconcept.com/). 
+* **Creation**: You can manually create your own config files, but we advise using the notebook titled "Create_Expt_Config" and simply fill in the prompts to ensure that everything is correctly formatted. A JSON is a set of key-value pairs and the keys need to be exactly right or the workflow execution notebooks won't work because they won't be able to pull the information stored with those keys. 
+* **Storage**: Experiment config files should all be stored in one directory, and the path to that directory should be correct in the top part of every workflow execution notebook, that way you'll be able to select the correct experiment whenever you run the notebook. 
 
 
 # Hardware-Labware config files
