@@ -18,8 +18,9 @@ Unlike the other notebooks this one requires you to actually edit the code in th
 ### How to use it
 
 #### Before running the script
-*Define the absolute positions of all the wells for every plate position. Assuming that you are working with 24 well plates all you need to do is define the position of the first well in position 0 on the machine and update this in the relevant config file (variable 'plate_start_position' in duckbot/ConfigFiles/PlatePositionsConfig.py). You will also want to check that the offsets between plates and between wells are also correct. 
+* Define the absolute positions of all the wells for every plate position. Assuming that you are working with 24 well plates all you need to do is define the position of the first well in position 0 on the machine and update this in the relevant config file (variable 'plate_start_position' in duckbot/ConfigFiles/PlatePositionsConfig.py). You will also want to check that the offsets between plates and between wells are also correct. 
 * Define the machine parameters in duckbot/ConfigFiles/HardwareLabwareConfigs)
+
 "media_reservoir" and  "duckweed_reservoir_loc" = A spot at the center of the media reservoir you will be using to dispense media from (this is where the syringe will move to in order to aspirate, and the reservoir the duckweed will be transferred from. 
  "tool_positions" = The index of each tool (You can check this using Duet Web Controller). 
  "dispense_calcs"  = Volumes to use for media dispensing 
