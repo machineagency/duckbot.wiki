@@ -7,8 +7,6 @@ Creates a JSON file defining the key details of your experimental design. This J
 ### How to use it
 Unlike the other notebooks this one requires you to actually edit the code in the cell marked "ACTION REQUIRED". Otherwise you just click through the cells, running each one. 
 
-### Other notes
-
 # Notebook 1 - Plate set up
 
 ### What does it do?
