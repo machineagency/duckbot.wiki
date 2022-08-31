@@ -35,9 +35,12 @@ Duckweed transfer: Place a container filled with fronds of the relevant duckweed
 
 # Notebook 2 - Image plates
 
-Note that by default image data will be saved to duckbot/test_data/YOUR_EXPT_NAME. If you want to change this then just search for 'test_data' in the notebook to find the relevant cell and edit this. 
 
-This notebook will guide you through collecting images of duckweed at a single time point of a growth assay experiment. You will run this notebook every time you want to collect image data and the resulting image files will be saved into the folder you predefined. 
+
+### What does it do?
+This notebook will guide you through collecting images of duckweed at a single time point of a growth assay experiment. You will run this notebook every time you want to collect image data and the resulting image files will be saved into the folder defined in the notebook. 
+
+Note that by default **image data will be saved to duckbot/test_data/YOUR_EXPT_NAME**. If you want to change this then just search for 'test_data' in the notebook to find the relevant cell and edit this. 
 
 ## Ensure the following before running anything in this notebook:
 
