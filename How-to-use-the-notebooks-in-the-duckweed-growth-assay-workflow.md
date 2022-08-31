@@ -49,12 +49,11 @@ Run the cells in the notebook in order. Images will be automatically collected a
 ### What does it do?
 The key thing this script does is make use of computer vision tools to identify duckweed in all the image files produced during the experiment and then extract the area of duckweed fronds in pixels-squared to be able to produce growth curves and a dose-repsonse curve.
 
-The image analysis relies to a large extent on images being uniform in composition and lighting. The image analysis method also produces a figure showing you what the algorithm thinks is duckweed. One of those is produced for every analysed image and saved in a folder called 'processed' in the same folder that houses the original input images. So you can go and check if those look right and if necessary make tweaks to the analysis method itself ('calculate_plant_pixels' in utils/DataAnalysisUtils). The algorithms used are from the plant CV package that has its own documentation and tutorials (https://plantcv.danforthcenter.org/) and from Open CV (https://pypi.org/project/opencv-python/)
+The image analysis relies to a large extent on images being uniform in composition and lighting. The image analysis method also produces a figure showing you what the algorithm thinks is duckweed. One of those is produced for every analysed image and saved in a folder called 'processed' in the same folder that houses the original input images. So you can go and check if those look right and if necessary make tweaks to the analysis method itself ('calculate_plant_pixels' in utils/DataAnalysisUtils). The algorithms used are from the plant CV package that has its own documentation and tutorials (https://plantcv.danforthcenter.org/) and from Open CV (https://pypi.org/project/opencv-python/).
+
+The methods in this notebook rely on image files being saved with this exact format "exptname_plate_wellID_yyyymmdd.jpg. That's how the script can calculate the days-post-initiation and match up the image to the well it came from. 
 
 ### How to use it
- * Directly enter the startdate of the experiment into the cell in section 1 where prompted, in the format yyyy-mm-dd. 
+ * Directly enter the start date of the experiment into the cell in section 1 where prompted, in the format yyyy-mm-dd. 
  * Run the cells in section 2 and select the appropriate config file
  * Run the remaining cells to analyze images and produce summary figures. To modify the analysis methods you can play around with the code in the data analysis library in the 'utils' folder.  
- ##### Assumptions made by this notebook
-  - Experimental data are a timeseries of images of duckweed growing in 24 plate wells. Image files are stored in the same directory according to the format "exptname_plate_wellID_yyyymmdd.jpg. Note that 
-  - Experiment metadata are stored in a .json file, with information on which samples and media are in which wells. 
