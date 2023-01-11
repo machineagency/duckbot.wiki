@@ -14,15 +14,15 @@ While these applications might cater exactly to your planned use case, they most
 This wiki is primarily concerned with configuring and operating a Duckbot, including documentation & examples. We encourage you to poke around the example to get a feel for what you can do! That said, making a Duckbot first requires building a Jubilee. This wiki also contains information to help scientists to get started with Jubilee more generally. 
 
 _If you want to build a Jubilee..._
-* Head over to the [Jubilee](https://jubilee3d.com/index.php?title=Main_Page) project page, which contains all the information to purchase parts and assembly instructions. All the parts needed to build a Jubilee have been assembled into a kit, but note that if you want to use the tools discussed on this page, there are additional parts & assembly required (see _If you want to make a Duckbot_ section below).
+* Resources to build a Jubilee are consolidated on the [_Jubilee Build Resources_](https://github.com/machineagency/duckbot/wiki/Jubilee-Build-Resources) page. All the parts needed to build a Jubilee have been assembled into a kit, but note that if you want to use the tools discussed on this page, there are additional parts & assembly required (see _If you want to make a Duckbot_ section below).
 * We've also put together a YouTube series which guides you through the assembly instructions (_link to come_)
 
 _If you want to make a Duckbot..._
-* This means you already have a fully functioning Jubilee! You can head over to the _Making a Duckbot_ page of the wiki for more information on building the various tools. 
+* This means you already have a fully functioning Jubilee! You can head over to the [_Making a Duckbot_](https://github.com/machineagency/duckbot/wiki/Making-a-Duckbot) page for more information on building the various tools. 
 * While the examples in this wiki will often use multiple or all of the Duckbot-specific tools, note that there is no requirement to build every tool. 
 
 _If you want to operate a Duckbot..._
-* This means you have a fully functioning Jubilee, outfitted with the Duckbot-specific tools relevant to your application! You can head to the Examples page, or read the Documentation.
+* This means you have a fully functioning Jubilee, outfitted with Duckbot-specific tools relevant to your application! You can look at the [_Examples_](https://github.com/machineagency/duckbot/wiki/Examples), or consult the [_Reference_](https://github.com/machineagency/duckbot/wiki/Reference).
 
 
 _If you have questions..._
