@@ -1,9 +1,12 @@
 _In progress_
 
-**Making a tool**
+# Making a tool
 
-Like making a jubilee, making a tool requires a 3D printer, a laser cutter, a cheap soldering iron and some hand tools.
-Every tool has one side that is functionally identical to all other tools. This side is used to pick up and lock tools by the (tool pick-up part name).
+To make any tool you will need:
+* 3D printer
+* Laser cutter
+* Soldering iron (cheap one is fine!)
+* Hex keys
 
 (add picture of backs of tools) 
 
@@ -15,14 +18,21 @@ All tools also have tool wings which allow them to sit on a parking post when th
 If you are just getting started making tools it may be useful to stock up on these materials to save you time when making tools in the future.
 (List of items every tool uses)
 
+###Setting tool offsets
+Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
+
+
+###Setting up motors
+
+###Setting up cameras
 
    
 
+#Tools
 
+### Inoculation loop tool
 
-
-**Inoculation loop tool**
-Inoculation loops can be can be used with the [jubilee pen tool](https://jubilee3d.com/index.php?title=Passive_Pen_Tool).
+Inoculation loops can be can be used with the [jubilee pen tool](https://jubilee3d.com/index.php?title=Passive_Pen_Tool). 
 
 
 
