@@ -45,14 +45,14 @@ Inoculation loops can be can be used with the [jubilee pen tool](https://jubilee
 
 
 
-**Side-facing camera tool**
+### Side-facing camera tool
 
 
-**Top-facing camera tool**
+### Top-facing camera tool
 
 
-**10cc syringe tool**
+### 10cc syringe tool
 
 
-**50cc syringe tool**
+### 50cc syringe tool
 
