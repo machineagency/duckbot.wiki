@@ -16,13 +16,13 @@ All tools also have tool wings which allow them to sit on a parking post when th
 
 If you are just getting started making tools, it may be useful to stock up on these materials to save you time when making tools in the future.
 (List of items every tool uses)
-tool balls
-M3 screws
-M5 screws
-heat set inserts for M3
-Acrylic for wedge plate
-o-rings for tool wing 
-metal rods for parking post
+* tool balls
+* M3 screws
+* M5 screws
+* heat set inserts for M3
+* Acrylic for wedge plate
+* o-rings for tool wing 
+* metal rods for parking post
 
 ### Fabricating tools
 
