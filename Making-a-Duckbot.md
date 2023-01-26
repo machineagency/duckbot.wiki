@@ -12,16 +12,23 @@ To make any tool you will need:
 
 The attachment side has 3 tool balls, and a laser cut wedge plate. All tools have heat set inserts so the wedge plate can attached securely.  
 All tools also have tool wings which allow them to sit on a parking post when they are not being used. 
-(picture of parking post
+(picture of parking post)
 
 If you are just getting started making tools, it may be useful to stock up on these materials to save you time when making tools in the future.
 (List of items every tool uses)
+
 tool balls
+
 M3 screws
+
 M5 screws
+
 heat set inserts for M3
+
 Acrylic for wedge plate
+
 o-rings for tool wing 
+
 metal rods for parking post
 
 ### Fabricating tools
