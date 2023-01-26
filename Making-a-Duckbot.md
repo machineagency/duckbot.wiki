@@ -24,20 +24,20 @@ Acrylic for wedge plate
 o-rings for tool wing 
 metal rods for parking post
 
-Fabricating tools
+### Fabricating tools
 
 
-###Setting tool offsets
+### Setting tool offsets
 Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
 
 
-###Setting up motors
+### Setting up motors
 
-###Setting up cameras
+### Setting up cameras
 
    
 
-#Tools
+# Tools
 
 ### Inoculation loop tool
 
