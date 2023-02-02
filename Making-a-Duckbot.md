@@ -60,14 +60,14 @@ Inoculation loops can be can be used with the [jubilee pen tool](https://jubilee
 * duckweed handling (by aspirating to the top of the frond) 
 
 **Build Resources**
+* [Syringes](https://www.amazon.com/gp/product/B08LMW7M1L)
 * [Shopping list](https://docs.google.com/spreadsheets/d/19zSPgaUJId5xt-jpjvXQGE22AiIK3zP_XUoAT0gs4UI/edit#gid=1582949094)
 * [Fabrication Files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe)
 * [Assembly Instructions](https://github.com/machineagency/jubilee_syringe_tool/blob/main/assembly_instructions/syringe_assembly_instructions.pdf)
 * (Assembly video coming soon!)
 
-The 10cc syringe tool has an order sheet for parts, fabrication files and assembly instructions in the Jubile3d wiki [here](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool). If you are 
-
-The tool is made to fit [these syringes.](https://www.amazon.com/gp/product/B08LMW7M1L)If you can't order the syringes linked here you may need to change the solidworks file. There are directions in the 10cc fabrication file in [this repository](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe). 
+**Additional Info**
+The 10cc syringe tool has its own page in the Jubile3D wiki [here](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool). The tool is made to fit the syringes linked above. If you can't order the syringes linked here you may need to change the solidworks file. There are directions in the 10cc fabrication file in [this repository](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe). 
 
 ### 50cc syringe tool
 The 50cc syringe can be used for higher volume liquid handling tasks, such as dispensing media for experimental plate setup. Aside from a few of the 3D printed parts, the 10cc and 50cc tools are identical, so the same assembly and shopping lists is used.
