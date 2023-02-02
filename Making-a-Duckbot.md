@@ -70,6 +70,7 @@ The tool is made to fit [these syringes.](https://www.amazon.com/gp/product/B08L
 The 50cc syringe can be used for higher volume liquid handling tasks, such as dispensing media for experimental plate setup. Aside from a few of the 3D printed parts, the 10cc and 50cc tools are identical, so the same assembly and shopping lists is used.
 
 [Shopping list](https://docs.google.com/spreadsheets/d/19zSPgaUJId5xt-jpjvXQGE22AiIK3zP_XUoAT0gs4UI/edit#gid=1582949094)
+
 [Fabrication Files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/50cc%20syringe)
 [Assembly Instructions](https://github.com/machineagency/jubilee_syringe_tool/blob/main/assembly_instructions/syringe_assembly_instructions.pdf)
 (Assembly video coming soon!)
