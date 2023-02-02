@@ -51,6 +51,8 @@ Inoculation loops can be can be used with the [jubilee pen tool](https://jubilee
 
 
 ### 10cc syringe tool
+The 10cc syringe tool has an order sheet for part, fabrication files and assembly instructions in the Jubile3d wiki [here](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool)
+
 
 
 ### 50cc syringe tool
