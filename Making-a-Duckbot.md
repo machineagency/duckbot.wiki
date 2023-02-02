@@ -59,4 +59,4 @@ The 10cc syringe tool has an order sheet for parts, fabrication files and assemb
 The tool is made to fit [these syringes.](https://www.amazon.com/gp/product/B08LMW7M1L)If you can't order the syringes linked here you may need to change the solidworks file. There are directions in the 10cc fabrication file in [this repository](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe). 
 
 ### 50cc syringe tool
-
+The 50cc syringe can be used for higher volume liquid handling tasks, such as dispensing media for experimental plate setup. 
