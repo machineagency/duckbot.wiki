@@ -50,7 +50,8 @@ The bed plate uses a combination of 3D printed, laser cut, and ordered parts.
 Inoculation loops can be can be used with the jubilee pen tool.
 
 * [jubilee pen tool](https://jubilee3d.com/index.php?title=Passive_Pen_Tool)
-
+* [Fabrication files](https://github.com/machineagency/jubilee/tree/main/tools/jubilee_tools/tools/passive_pen_tool/fabrication_exports/stls)
+* Assembly instructions coming soon!
 
 ## Side-facing camera tool
 
