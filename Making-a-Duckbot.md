@@ -54,6 +54,14 @@ Inoculation loops can be can be used with the jubilee pen tool.
 * Assembly instructions coming soon!
 
 ## Side-facing camera tool
+**Uses**
+* Images from the side (camera points toward the bed when on parking post)
+
+**Build Resources**
+* Camera link coming soon!
+* Shopping list coming soon!
+* [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/side%20camera)
+* Assembly instructions coming soon!
 
 
 ## Top-facing camera tool
