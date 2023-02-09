@@ -25,7 +25,8 @@ If you are just getting started making tools, it may be useful to stock up on th
 ### Parking posts
 All tools need a place to stay when they are not being used. Jubilee uses a parking post design with metal rods for a tool to rest on. Parking posts all have similar design, but the distance between the metal rods can be different depending on the tool width. The parking posts have 3D printed parts and ordered parts. To assemble a parking post you will additionally need a clamp to push the metal rods into the 3D printed part.
 
-* [Fabrication files](https://jubilee3d.com/index.php?title=Parking_Post) (individual tools also will have the parking post files)
+**Build Resources**
+* [Fabrication files](https://jubilee3d.com/index.php?title=Parking_Post) (individual tools will also have parking post files)
 * [Assembly instructions](https://github.com/machineagency/jubilee/blob/main/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 
 ### Fabricating tools
