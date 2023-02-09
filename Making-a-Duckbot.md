@@ -13,7 +13,7 @@ The attachment side has 3 tool balls and a wedge plate. All tools have heat set 
 (picture of parking post)
 
 If you are just getting started making tools, it may be useful to stock up on these materials to save you time when making tools in the future.
-(List of items every tool uses)
+You may have some of these leftover from building your jubilee.
 * tool balls
 * M3 screws
 * M5 screws
