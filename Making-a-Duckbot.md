@@ -42,19 +42,19 @@ The bed plate uses a combination of 3D printed, laser cut, and ordered parts.
 
 # Tools
 
-### Inoculation loop tool
+## Inoculation loop tool
 
 Inoculation loops can be can be used with the [jubilee pen tool](https://jubilee3d.com/index.php?title=Passive_Pen_Tool). 
 
 
 
-### Side-facing camera tool
+## Side-facing camera tool
 
 
-### Top-facing camera tool
+## Top-facing camera tool
 
 
-### 10cc syringe tool
+## 10cc syringe tool
 **Uses**
 * fine, low volume liquid handling 
 * duckweed handling (by aspirating to the top of the frond) 
@@ -70,7 +70,7 @@ Inoculation loops can be can be used with the [jubilee pen tool](https://jubilee
 
 The 10cc syringe tool has its own page in the Jubile3D wiki [here](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool). The tool is made to fit the syringes linked above. If you can't order the syringes linked here you may need to change the solidworks file. There are directions in the 10cc fabrication file in [this repository](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe). 
 
-### 50cc syringe tool
+## 50cc syringe tool
 The 50cc syringe can be used for higher volume liquid handling tasks, such as dispensing media for experimental plate setup. Aside from a few of the 3D printed parts, the 10cc and 50cc tools are identical, so the same assembly and shopping lists is used.
 
 **Build Resources**
