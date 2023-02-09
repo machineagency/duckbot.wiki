@@ -29,8 +29,6 @@ All tools need a place to stay when they are not being used. Jubilee uses a park
 * [Fabrication files](https://jubilee3d.com/index.php?title=Parking_Post) (individual tools will also have parking post files)
 * [Assembly instructions](https://github.com/machineagency/jubilee/blob/main/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 
-### Fabricating tools
-
 
 ### Setting tool offsets
 Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
