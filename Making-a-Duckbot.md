@@ -51,7 +51,7 @@ Inoculation loops can be can be used with the jubilee pen tool.
 
 * [jubilee pen tool](https://jubilee3d.com/index.php?title=Passive_Pen_Tool)
 * [Fabrication files](https://github.com/machineagency/jubilee/tree/main/tools/jubilee_tools/tools/passive_pen_tool/fabrication_exports/stls)
-* Assembly instructions coming soon!
+* [Assembly instructions](https://github.com/machineagency/duckbot/blob/main/Assembly%20Instructions/Innoculation%20Loop%20Tool%20Assembly.pdf)
 
 ## Side-facing camera tool
 **Uses**
@@ -61,7 +61,7 @@ Inoculation loops can be can be used with the jubilee pen tool.
 * Camera link coming soon!
 * Shopping list coming soon!
 * [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/side%20camera)
-* [Assembly instructions](https://github.com/machineagency/duckbot/blob/main/Assembly%20Instructions/Innoculation%20Loop%20Tool%20Assembly.pdf)
+* Assembly instructions coming soon!
 
 
 ## Top-facing camera tool
