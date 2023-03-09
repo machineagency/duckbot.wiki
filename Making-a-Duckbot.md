@@ -96,7 +96,7 @@ Inoculation loops can be can be used with the jubilee pen tool.
 
 **Additional Info**
 
-The 10cc syringe tool has its own page in the Jubile3D wiki [here](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool). The tool is made to fit the syringes linked above. If you can't order the syringes linked here you may need to change the solidworks file. There are directions in the 10cc fabrication file in [this repository](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe). 
+The 10cc syringe tool has its own page in the [Jubile3D wiki](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool). There are more resources including code to configure the tool in duet. The tool is made to fit the syringes linked above. If you can't order the syringes linked here you may need to change the solidworks file. There are directions in the 10cc fabrication file in [this repository](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe). 
 
 ## 50cc syringe tool
 **Uses**
@@ -109,4 +109,5 @@ The 10cc syringe tool has its own page in the Jubile3D wiki [here](https://jubil
 * (Assembly video coming soon!)
 
 **Additional Info**
- Aside from a few of the 3D printed parts, the 10cc and 50cc tools are identical, so the same assembly and shopping list is used.
+
+ Aside from a few of the 3D printed parts, the 10cc and 50cc tools are identical, so the same assembly and shopping list is used. The [Jubile3D wiki](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool) has the code to configure the tool in duet.
