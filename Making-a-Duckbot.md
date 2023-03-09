@@ -32,11 +32,11 @@ All tools need a place to stay when they are not being used. Jubilee uses a park
 
 ## Setting tool offsets
 Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
-
+Jupiter notebook tutorial coming soon!
 
 ## Bedplate
 The Duckbot has a unique bed plate that allows well plates to be placed securely in a consistent position. 
-The bed plate uses a combination of 3D printed, laser cut, and ordered parts.
+The bed plate uses a combination of 3D printed, laser cut, and ordered parts. The jubilee wiki has a [Lab Automation Plate page](https://jubilee3d.com/index.php?title=Lab_Automation_Plate) with all the resources to build and set up the bed plate.
 
 
 # Tools
