@@ -64,6 +64,7 @@ Inoculation loops can be can be used with the jubilee pen tool.
 
 **Build Resources**
 * [Camera](https://www.amazon.com/gp/product/B07YHJK4LN/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1)
+* [Connector](https://www.amazon.com/dp/B00NH11PEY)
 * Shopping list coming soon!
 * [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/side%20camera)
 * Assembly instructions coming soon!
