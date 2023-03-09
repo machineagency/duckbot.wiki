@@ -46,8 +46,12 @@ The bed plate uses a combination of 3D printed, laser cut, and ordered parts.
 # Tools
 
 ## Inoculation loop tool
-
 Inoculation loops can be can be used with the jubilee pen tool.
+
+**Uses**
+* Holding inoculation loops
+* Holding other cylindrical things
+* Low pressure collisions (e.g. pushing a pen into paper to write)
 
 * [jubilee pen tool](https://jubilee3d.com/index.php?title=Passive_Pen_Tool)
 * [Fabrication files](https://github.com/machineagency/jubilee/tree/main/tools/jubilee_tools/tools/passive_pen_tool/fabrication_exports/stls)
@@ -58,14 +62,23 @@ Inoculation loops can be can be used with the jubilee pen tool.
 * Images from the side (camera points toward the bed when on parking post)
 
 **Build Resources**
-* Camera link coming soon!
+* [Camera](https://www.amazon.com/gp/product/B07YHJK4LN/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1)
 * Shopping list coming soon!
 * [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/side%20camera)
 * Assembly instructions coming soon!
 
 
 ## Top-facing camera tool
+**Uses**
+* Images from the top
 
+**Build Resources**
+* [Camera](https://www.amazon.com/gp/product/B013JTY8WY)
+* [Connector](https://www.amazon.com/gp/product/B06XDNBM63)
+* [Lens set (optional)](https://www.amazon.com/gp/product/B07L92S9MT)
+* Shopping list coming soon!
+* [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/top%20camera)
+* Assembly instructions coming soon!
 
 ## 10cc syringe tool
 **Uses**
@@ -84,10 +97,14 @@ Inoculation loops can be can be used with the jubilee pen tool.
 The 10cc syringe tool has its own page in the Jubile3D wiki [here](https://jubilee3d.com/index.php?title=10cc_Syringe_Tool). The tool is made to fit the syringes linked above. If you can't order the syringes linked here you may need to change the solidworks file. There are directions in the 10cc fabrication file in [this repository](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/10cc%20syringe). 
 
 ## 50cc syringe tool
-The 50cc syringe can be used for higher volume liquid handling tasks, such as dispensing media for experimental plate setup. Aside from a few of the 3D printed parts, the 10cc and 50cc tools are identical, so the same assembly and shopping list is used.
+**Uses**
+* High volume liquid handling
 
 **Build Resources**
 * [Shopping list](https://docs.google.com/spreadsheets/d/19zSPgaUJId5xt-jpjvXQGE22AiIK3zP_XUoAT0gs4UI/edit#gid=1582949094)
 * [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/50cc%20syringe)
 * [Assembly Instructions](https://github.com/machineagency/jubilee_syringe_tool/blob/main/assembly_instructions/syringe_assembly_instructions.pdf)
 * (Assembly video coming soon!)
+
+**Additional Info**
+ Aside from a few of the 3D printed parts, the 10cc and 50cc tools are identical, so the same assembly and shopping list is used.
