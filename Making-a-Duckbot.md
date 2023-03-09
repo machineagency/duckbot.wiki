@@ -22,7 +22,7 @@ You may have some of these leftover from building your jubilee.
 * o-rings for tool wings 
 * metal rods for parking post
 
-### Parking posts
+## Parking posts
 All tools need a place to stay when they are not being used. Jubilee uses a parking post design with metal rods for a tool to rest on. Parking posts all have similar design, but the distance between the metal rods can be different depending on the tool width. The parking posts have 3D printed parts and ordered parts. To assemble a parking post you will additionally need a clamp or vice to push the metal rods into the 3D printed part.
 
 **Build Resources**
@@ -30,15 +30,11 @@ All tools need a place to stay when they are not being used. Jubilee uses a park
 * [Assembly instructions](https://github.com/machineagency/jubilee/blob/main/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 
 
-### Setting tool offsets
+## Setting tool offsets
 Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
 
 
-### Setting up motors
-
-### Setting up cameras
-
-### Bedplate
+## Bedplate
 The Duckbot has a unique bed plate that allows well plates to be placed securely in a consistent position. 
 The bed plate uses a combination of 3D printed, laser cut, and ordered parts.
 
