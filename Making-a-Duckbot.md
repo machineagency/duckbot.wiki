@@ -25,10 +25,15 @@ You may have some of these leftover from building your jubilee.
 ## Parking posts
 All tools need a place to stay when they are not being used. Jubilee uses a parking post design with metal rods for a tool to rest on. Parking posts all have similar design, but the distance between the metal rods can be different depending on the tool width. The parking posts have 3D printed parts and ordered parts. To assemble a parking post you will additionally need a clamp or vice to push the metal rods into the 3D printed part.
 
+
+
 **Build Resources**
 * [Fabrication files](https://jubilee3d.com/index.php?title=Parking_Post) (individual tools will also have parking post files)
 * [Assembly instructions](https://github.com/machineagency/jubilee/blob/main/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 
+## Wire Management
+Many tools have wires that control tool components like motors and cameras. To keep wires wires out of the way we can use [large zip ties](https://www.amazon.com/Gardner-Bender-45-536UVBSP-Heavy-Duty-Electrical/dp/B000BOKN0C) to attach the wire to which hold the wires out of the way.
+(Add pictures of zip tie setup)
 
 ## Setting tool offsets
 Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
