@@ -15,7 +15,7 @@ This wiki is primarily concerned with configuring and operating a Duckbot, inclu
 
 _If you want to build a Jubilee..._
 * Resources to build a Jubilee are consolidated on the [_Jubilee Build Resources_](https://github.com/machineagency/duckbot/wiki/Jubilee-Build-Resources) page. All the parts needed to build a Jubilee have been assembled into a kit, but note that if you want to use the tools discussed on this page, there are additional parts & assembly required (see _If you want to make a Duckbot_ section below).
-* We've also put together a YouTube series which guides you through the assembly instructions (_link to come_)
+* We've also put together a [_video series_](https://www.youtube.com/watch?v=8JUbr9aU8eQ) which guides you through the assembly instructions
 
 _If you want to make a Duckbot..._
 * This means you already have a fully functioning Jubilee! You can head over to the [_Making a Duckbot_](https://github.com/machineagency/duckbot/wiki/Making-a-Duckbot) page for more information on building the various tools. 
