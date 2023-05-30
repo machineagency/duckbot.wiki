@@ -1,1 +1,9 @@
-_to come_
+This page collates resources for building your Jubilee. 
+
+## General Jubilee Resources
+- [**Jubilee Wiki**](https://jubilee3d.com/index.php?title=Main_Page_).  This is the main documentation for the Jubilee project. We encourage you to look through the resources organized on the left-hand sidebar--there's a lot of info there! While not all pages on the wiki will be relevant for lab automation, many help demonstrate Jubilee functionality. In particular, the parts to build a Jubilee have been assembled into a [kit](https://www.filastruder.com/collections/jubilee/products/jubilee-motion-platform-kit); there are [assembly instructions](https://jubilee3d.com/index.php?title=Assembly_Instructions) for each step of the build; and you can see the existing [tools](https://jubilee3d.com/index.php?title=Tools) which have been developed
+- [**Jubilee Discord**](https://discord.gg/jubilee). The Jubilee Builders and Extenders Discord is actively used by the Jubilee Community. If you have a question about a build step or troubleshooting your machine, this is a great place to get help! Discussion is organized by topic--you may be interested in the `#lab-automation` channel, for example. 
+
+## Lab Automation Resources
+- [**Build Videos**](https://www.youtube.com/watch?v=8JUbr9aU8eQ). We made this series of videos to help supplement the pdf instructions found on the Jubilee wiki. These videos are catered to lab automation, as we omit the heated bed which would be necessary for e.g. 3D printing with your Jubilee. Follow along with these videos to go from sourcing parts to your first machine use!
+- [**Duckbot Tools**](https://github.com/machineagency/duckbot/wiki/Making-a-Duckbot). Head over to the Making a Duckbot page of this wiki to check out the Duckbot-specific tools that you might want to add to your new Jubilee!
