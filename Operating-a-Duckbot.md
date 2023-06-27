@@ -8,4 +8,4 @@
 - Install the python requirements within the virtual environment: `python3 -m pip install -r requirements.txt`
 - Add the duckbot utils path to your `.bashrc` file:
   - Open your `.bashrc` file: `nano ~/.bashrc`
-  - Add the following line to the end: `export PYTHONPATH=$PYTHONPATH:<path_to_your_duckbot_repo>/notebooks/utils`. For example, if you cloned the duckbot repository into `/home/pi`, this line would read: `export PYTHONPATH=$PYTHONPATH:/home/pi/notebooks/utils`
+  - Add the following line to the end: `export PYTHONPATH=$PYTHONPATH:<path_to_your_duckbot_repo>/notebooks/utils`. For example, if you cloned the duckbot repository into `/home/pi`, this line would read: `export PYTHONPATH=$PYTHONPATH:/home/pi/duckbot/notebooks/utils`
