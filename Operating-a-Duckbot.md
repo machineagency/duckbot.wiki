@@ -1,6 +1,4 @@
 ## Installation
-
-## Get the repository
 - Clone this repository: `git clone https://github.com/machineagency/duckbot.git`
 - We recommend using python virtual environments to handle dependencies. To do this:
   - Move into the new directory: `cd duckbot`
