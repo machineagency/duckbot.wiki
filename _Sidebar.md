@@ -1,5 +1,6 @@
 ### [Home](https://github.com/machineagency/duckbot/wiki)
 ### [Jubilee Build Resources](https://github.com/machineagency/duckbot/wiki/Jubilee-Build-Resources)
 ### [Making a Duckbot](https://github.com/machineagency/duckbot/wiki/Making-a-Duckbot)
+### [Operating a Duckbot](https://github.com/machineagency/duckbot/wiki/Operating-a-Duckbot)
 ### [Examples](https://github.com/machineagency/duckbot/wiki/Examples)
 ### [Reference](https://github.com/machineagency/duckbot/wiki/Reference)
